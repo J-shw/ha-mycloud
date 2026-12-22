@@ -1,0 +1,18 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "description": "Einrichtungsassistent für My Cloud",
+                "data": {
+                    "username": "Benutzername",
+                    "password": "Passwort"
+                }
+            }
+        },
+        "error": {
+            "auth": "Benutzername oder Passwort ist falsch.",
+            "connection": "Verbindung zum Server fehlgeschlagen.",
+            "unknown": "Ein unbekannter Fehler ist aufgetreten."
+        }
+    }
+}
