@@ -397,7 +397,7 @@ class MyCloudVolumeSizeSensor(CoordinatorEntity, SensorEntity):
     def __init__(self, coordinator, device_info, volume_name, volume):
         super().__init__(coordinator)
         self._attr_device_info = device_info
-        self._attr_unique_id = f"{volume['id']}_volume_size"
+        self._attr_unique_id = f"{volume_name}_volume_size"
         self._attr_name = f"{volume_name} Size"
         self._volume_id = volume['id']
 
